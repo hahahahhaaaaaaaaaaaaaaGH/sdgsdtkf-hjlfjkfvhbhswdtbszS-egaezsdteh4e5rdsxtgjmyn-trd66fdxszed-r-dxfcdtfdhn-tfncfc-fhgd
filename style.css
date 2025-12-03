@@ -1,0 +1,264 @@
+body{
+
+
+
+
+
+
+/*get rid of padding: ;*/
+
+
+padding-left: 0%;
+padding-right: 0%;
+padding-bottom: 0%;
+padding-top: 0%;
+margin: 0%;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}ul{
+
+
+
+
+
+
+/*get rid of padding: ;*/
+
+
+padding-left: 0%;
+padding-right: 0%;
+padding-bottom: 0%;
+padding-top: 0%;
+margin: 0%;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h2 {
+
+
+
+
+
+    text-align: center;
+    color: blueviolet;
+    background-color: cadetblue;
+}
+
+
+
+.heresspaceanspaceintroductioncommaspacebutspacenever {
+
+    text-align: center;
+    color: brown;
+    font-size: 9.432rem;
+}
+
+
+
+
+.navlinks{
+
+
+background-color: violet;
+text-align: center;
+font-size: 3.2rem;
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+li {
+
+padding: 999px;
+border: 8px solid yellowgreen;
+
+
+
+}
+li:hover{
+
+    background-color: blue;
+}
+.imagebanner_losers{
+
+    background-image: url("the/the_conn.jpg");
+
+    margin: 99px;
+    size-adjust:calc(1x.05);
+     
+    
+}
+img:hover{
+
+    
+    
+    content: url("the/Cabbage_Dance.webp");
+    
+
+    
+}
+img {
+    
+    width: 700px;
+    height: 700px;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+    @media screen and (min-width: 700px) {
+
+        ul {
+            text-align: right;
+        }
+        li {
+            display: inline-blocks;
+            border-bottom: 0px;
+
+
+        }
+        .ourspaceideaologies {
+            width: 33%;
+            display: inline-block;
+            vertical-align: top;
+
+        }
+
+
+    }
